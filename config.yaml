@@ -1,0 +1,25 @@
+gcp:
+  project_id: "your-gcp-project-id"   # Replace with your GCP Project ID
+  region: "us-central1"
+
+gcs:
+  raw_bucket: "healthcare-claims-raw"  # Will be created as healthcare-claims-raw-{project_id}
+
+bigquery:
+  bronze_dataset: "bronze"
+  silver_dataset: "silver"
+  gold_dataset: "gold"
+  location: "US"
+
+composer:
+  environment_name: "healthcare-pipeline"
+  region: "us-central1"
+
+data_generation:
+  num_members: 5000
+  num_providers: 1000
+  num_inpatient_claims: 15000
+  num_outpatient_claims: 50000
+  num_carrier_claims: 100000
+  start_date: "2022-01-01"
+  end_date: "2023-12-31"
