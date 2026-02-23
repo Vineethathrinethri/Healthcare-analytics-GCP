@@ -197,12 +197,3 @@ gsutil cp dags/claims_pipeline_dag.py gs://YOUR_COMPOSER_DAG_BUCKET/dags/
 - Table: denial rate by `state_code` sorted descending
 - Scorecard: overall denial rate vs inpatient vs carrier vs outpatient
 
----
-
-## Resume Highlights
-
-- Built an end-to-end healthcare claims data pipeline on GCP using Cloud Composer, Cloud Storage, and BigQuery
-- Implemented medallion architecture (Bronze/Silver/Gold) processing 170,000+ synthetic Medicare claims records
-- Designed BigQuery data models with multi-layer SQL transformations including type casting, deduplication using window functions, and analytical aggregations across inpatient, outpatient, and carrier claims
-- Orchestrated daily pipeline execution with Apache Airflow DAGs using native GCP operators (GCSToBigQueryOperator, BigQueryInsertJobOperator, BigQueryCheckOperator)
-- Built Looker Studio dashboards surfacing provider performance, member utilization by demographics, and claim denial trends
